@@ -4,12 +4,13 @@ Welcome to the sandbox wiki!
 
 ## Networks
 
-https://www.informatica.com/downloads/1568_high_perf_messaging_wp/Topics-in-High-Performance-Messaging.htm
+- https://www.informatica.com/downloads/1568_high_perf_messaging_wp/Topics-in-High-Performance-Messaging.htm
 
 ## Linux troubleshooting
 
-http://techblog.netflix.com/2015/11/linux-performance-analysis-in-60s.html
+- http://techblog.netflix.com/2015/11/linux-performance-analysis-in-60s.html
 
 ## Performance analysis
 
-http://bravenewgeek.com/everything-you-know-about-latency-is-wrong/
+- http://bravenewgeek.com/everything-you-know-about-latency-is-wrong/
+- http://techblog.netflix.com/2015/08/netflix-at-velocity-2015-linux.html (http://www.slideshare.net/brendangregg/velocity-2015-linux-perf-tools)
