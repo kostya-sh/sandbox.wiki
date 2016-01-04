@@ -14,3 +14,8 @@ Welcome to the sandbox wiki!
 
 - http://bravenewgeek.com/everything-you-know-about-latency-is-wrong/
 - http://techblog.netflix.com/2015/08/netflix-at-velocity-2015-linux.html (http://www.slideshare.net/brendangregg/velocity-2015-linux-perf-tools)
+
+## Distributed systems
+
+- http://bravenewgeek.com/from-the-ground-up-reasoning-about-distributed-systems-in-the-real-world/
+- http://blog.thislongrun.com/2015/03/the-cap-theorem-series.html
