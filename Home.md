@@ -19,3 +19,8 @@ Welcome to the sandbox wiki!
 
 - http://bravenewgeek.com/from-the-ground-up-reasoning-about-distributed-systems-in-the-real-world/
 - http://blog.thislongrun.com/2015/03/the-cap-theorem-series.html
+
+## For review
+
+- Implementing Dataflow With Threads (just reads and writes, no atomic operations)
+http://research.microsoft.com/pubs/64625/tr-2006-181.pdf
