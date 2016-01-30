@@ -21,6 +21,10 @@ Welcome to the sandbox wiki!
 - http://bravenewgeek.com/from-the-ground-up-reasoning-about-distributed-systems-in-the-real-world/
 - http://blog.thislongrun.com/2015/03/the-cap-theorem-series.html
 
+## Algorithms
+
+- Palindromes: https://habrahabr.ru/post/276195/
+
 ## For review
 
 - Implementing Dataflow With Threads (just reads and writes, no atomic operations)
