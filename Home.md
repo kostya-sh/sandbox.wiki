@@ -24,6 +24,7 @@ Welcome to the sandbox wiki!
 ## Algorithms
 
 - Palindromes: https://habrahabr.ru/post/276195/
+- Slides and lecutres: http://www3.cs.stonybrook.edu/~algorith/video-lectures/
 
 ## For review
 
