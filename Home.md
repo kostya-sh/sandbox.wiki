@@ -15,6 +15,7 @@ Welcome to the sandbox wiki!
 - http://bravenewgeek.com/everything-you-know-about-latency-is-wrong/
 - http://techblog.netflix.com/2015/08/netflix-at-velocity-2015-linux.html (http://www.slideshare.net/brendangregg/velocity-2015-linux-perf-tools)
 - http://www.brendangregg.com/linuxperf.html
+- https://habrahabr.ru/company/ua-hosting/blog/281519/
 
 ## Distributed systems
 
