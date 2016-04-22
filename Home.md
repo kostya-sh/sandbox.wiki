@@ -21,6 +21,7 @@ Welcome to the sandbox wiki!
 
 - http://bravenewgeek.com/from-the-ground-up-reasoning-about-distributed-systems-in-the-real-world/
 - http://blog.thislongrun.com/2015/03/the-cap-theorem-series.html
+- https://github.com/aphyr/distsys-class
 
 ## Algorithms
 
